@@ -1,0 +1,45 @@
+# Universal
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
+
+# Node/JS
+node_modules/
+dist/
+build/
+*.log
+.env*
+coverage/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Java
+target/
+*.class
+*.jar
+.gradle/
+
+# Go
+*.exe
+*.test
+vendor/
+*.out
+
+# Terraform
+.terraform/
+*.tfstate*
+*.tfvars
+.terraform.lock.hcl
+
+# Lockfiles
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
